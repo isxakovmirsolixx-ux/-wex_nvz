@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>wex_nvz — Журнал учеников</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Заставка перед входом -->
+  <div id="splash">
+    <div class="splash-text" aria-label="wex_nvz">
+      <span>w</span><span>e</span><span>x</span><span>_</span><span>n</span><span>v</span><span>z</span>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <header class="top">
+      <div>
+        <h1>Журнал учеников</h1>
+        <p class="brand">wex_nvz</p>
+      </div>
+      <div class="clock">
+        <div id="date">--</div>
+        <div id="time">--:--:--</div>
+      </div>
+    </header>
+
+    <section class="card">
+      <form id="addForm" class="add">
+        <input id="nameInput" type="text" placeholder="Имя ученика" maxlength="40" autocomplete="off" required>
+        <button type="submit" class="btn-add">Добавить</button>
+      </form>
+      <ul id="list" class="list"></ul>
+      <p id="empty" class="empty">Список пуст. Добавьте первого ученика.</p>
+    </section>
+
+    <section class="card">
+      <h2>Отчёт за день</h2>
+      <div class="stats">
+        <div class="stat s-came"><b id="cCame">0</b><span>Пришёл</span></div>
+        <div class="stat s-no"><b id="cNo">0</b><span>Без причины</span></div>
+        <div class="stat s-reason"><b id="cReason">0</b><span>Причина</span></div>
+        <div class="stat s-left"><b id="cLeft">0</b><span>Ушёл</span></div>
+      </div>
+      <div id="report" class="report"></div>
+      <div class="actions">
+        <button id="copyBtn" class="ghost">Скопировать отчёт</button>
+        <button id="clearBtn" class="ghost danger">Очистить день</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
